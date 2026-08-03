@@ -1,0 +1,65 @@
+// Auto-generated code. Do not edit.
+namespace myTiles {
+    //% fixedInstance jres blockIdentity=images._tile
+    export const transparency16 = image.ofBuffer(hex``);
+
+    helpers._registerFactory("tilemap", function(name: string) {
+        switch(helpers.stringTrim(name)) {
+            case "level1":
+            case "level1":return tiles.createTilemap(hex`2400290000000000000000000000000000000000000000000000000000000000000000000000000000020101010101010101030000020101010101010101030000020101010101010101030000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0b01010c0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0906060a0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0800000506060a0d0d0906060700000506060606060606060700000506060a0d0d090606070000000000040d0d080000000000000000000000000000000000000000040d0d080000000000000000040d0d080000000000000000000000000000000000000000040d0d0800000000000201010c0d0d0b01010300000201010101010101010300000201010c0d0d0b0101030000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0b01010c0d0d0e130f0d0d0d0b01010c0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0d0d0d0d0d0d1416120d0d0d0d0d0d0d0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0d0d0d0d0d0d1015110d0d0d0d0d0d0d0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0906060a0d0d0d0d0d0d0d0d0906060a0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0800000506060a0d0d0906060700000506060606060606060700000506060a0d0d090606070000000000040d0d080000000000000000000000000000000000000000040d0d080000000000000000040d0d080000000000000000000000000000000000000000040d0d0800000000000201010c0d0d0b01010300000000000000000000000000000201010c0d0d0b0101030000040d0d0d0d0d0d0d0d080000000000000000000000000000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000000000000000000000000000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000000000000000000000000000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000000000000000000000000000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000000000000000000000000000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000000000000000000000000000040d0d0d0d0d0d0d0d0800000506060a0d0d0906060700000000000000000000000000000506060a0d0d090606070000000000040d0d080000000000000000000000000000000000000000040d0d080000000000000000040d0d080000000000000000000000000000000000000000040d0d0800000000000201010c0d0d0b01010300000201010101010101010300000201010c0d0d0b0101030000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0b01010c0d0d0d0d0d0d0d0d0b01010c0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0906060a0d0d0d0d0d0d0d0d0906060a0d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d080000040d0d0d0d0d0d0d0d0800000506060606060606060700000506060a0d0d090606070000050606060606060606070000000000000000000000000000000000040d0d0800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000`, img`
+....................................
+.2222222222..2222222222..2222222222.
+.2........2..2........2..2........2.
+.2........2..2........2222........2.
+.2........2..2....................2.
+.2........2..2....................2.
+.2........2..2........2222........2.
+.2........2..2........2..2........2.
+.2222..2222..2222222222..2222..2222.
+....2..2....................2..2....
+....2..2....................2..2....
+.2222..2222..2222222222..2222..2222.
+.2........2..2........2..2........2.
+.2........2222........2222........2.
+.2................................2.
+.2................................2.
+.2........2222........2222........2.
+.2........2..2........2..2........2.
+.2222..2222..2222222222..2222..2222.
+....2..2....................2..2....
+....2..2....................2..2....
+.2222..2222..............2222..2222.
+.2........2..............2........2.
+.2........2..............2........2.
+.2........2..............2........2.
+.2........2..............2........2.
+.2........2..............2........2.
+.2........2..............2........2.
+.2222..2222..............2222..2222.
+....2..2....................2..2....
+....2..2....................2..2....
+.2222..2222..2222222222..2222..2222.
+.2........2..2........2..2........2.
+.2........2222........2222........2.
+.2................................2.
+.2................................2.
+.2........2222........2222........2.
+.2........2..2........2..2........2.
+.2222222222..2222..2222..2222222222.
+................2..2................
+................2222................
+`, [myTiles.transparency16,sprites.dungeon.greenOuterNorth0,sprites.dungeon.greenOuterNorthWest,sprites.dungeon.greenOuterNorthEast,sprites.dungeon.greenOuterWest0,sprites.dungeon.greenOuterSouthEast,sprites.dungeon.greenOuterSouth1,sprites.dungeon.greenOuterSouthWest,sprites.dungeon.greenOuterEast0,sprites.dungeon.greenInnerNorthWest,sprites.dungeon.greenInnerNorthEast,sprites.dungeon.greenInnerSouthWest,sprites.dungeon.greenInnerSouthEast,sprites.dungeon.floorLight0,sprites.dungeon.darkGroundNorthWest0,sprites.dungeon.darkGroundNorthEast0,sprites.dungeon.darkGroundSouthWest0,sprites.dungeon.darkGroundSouthEast0,sprites.dungeon.darkGroundEast,sprites.dungeon.darkGroundNorth,sprites.dungeon.darkGroundWest,sprites.dungeon.darkGroundSouth,sprites.dungeon.collectibleInsignia], TileScale.Sixteen);
+        }
+        return null;
+    })
+
+    helpers._registerFactory("tile", function(name: string) {
+        switch(helpers.stringTrim(name)) {
+            case "baseTransparency16":
+            case "transparency16":return transparency16;
+        }
+        return null;
+    })
+
+}
+// Auto-generated code. Do not edit.
